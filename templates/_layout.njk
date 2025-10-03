@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        {% if id != 'index' %} 
+            <title>{{title}} | Andrej Meliska</title>
+        {% endif %}
+        {% if id == 'index' %} 
+            <title>Andrej Meliska</title>
+        {% endif %}
+
+        <link rel="icon" type="image/x-icon" href="/img/favicon.png">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600&display=swap">
+        <script src="https://kit.fontawesome.com/f34e6a48ea.js" crossorigin="anonymous"></script>    
+        <link rel="stylesheet" href="css/normalize.css?{{build}}">
+        <link rel="stylesheet" href="css/style.css?{{build}}">
+        <link rel="stylesheet" href="css/navigation.css?{{build}}">    
+    </head>
+    
+    <body>
+    
+        <header>
+            {% include "./includes/_navbar.njk" %}
+        </header>
+
+        <main>
+            <div class="content">
+                {% include "./includes/_breadcrumb.njk" %}
+
+                
+
+                    {% block content %}
+                    {% endblock %}
+    
+                
+            </div>
+        </main>
+
+        {% if ((id == 'hobbies-1') or (id == 'hobbies-2') or (id == 'hobbies-3')) %}
+        {% else %}
+            {% include "./includes/_sidebar.njk" %}
+        {% endif %}
+        {% include "./includes/_footer.njk" %}
+        <script>
+        document.querySelector('.btn').addEventListener('click', function() {
+            document.querySelectorAll('.items').forEach(
+                elem => {
+                    elem.classList.toggle('show')
+                }
+            )
+        });
+        window.addEventListener('scroll',function(){
+            var scroll = document.querySelector('.scrollTop');
+            scroll.classList.toggle("active", (window.innerHeight + window.scrollY) >= document.body.offsetHeight)
+        })
+    </script>
+    </body>
+</html>

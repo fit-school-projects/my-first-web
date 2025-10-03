@@ -1,0 +1,10 @@
+    <nav>
+        <ul class="nav-links">
+            <li class="logo {% if id == 'index' %} logo-active{% endif %}"><a href="./">Andrej <span>Meliška</span></a></li>
+            <li class="items{% if id == 'about' %} selected{% endif %}"><a href="about.html"><span class="fa-solid fa-face-grin fa-2x"></span>About me</a></li>
+            <li class="items{% if id.slice(0,7) == 'hobbies' %} selected{% endif %}"><a href="hobbies.html"><span class="fa-solid fa-person-hiking fa-2x"></span>Hobbies</a></li>
+            <li class="items{% if id.slice(0,7) == 'service' %} selected{% endif %}"><a href="service.html"><span class="fa-solid fa-bell-concierge fa-2x"></span>Services</a></li>
+            <li class="items{% if id == 'contact' %} selected{% endif %}"><a href="contact.html"><span class="fa-solid fa-envelope fa-2x"></span>Contact</a></li>
+            <li class="btn"><span class="fas fa-bars"></span></li>
+        </ul>
+    </nav>

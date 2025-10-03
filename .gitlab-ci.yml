@@ -1,0 +1,19 @@
+image: node:latest
+cache:
+  paths:
+  - node_modules/
+
+pages:
+  stage: deploy
+  script:
+  - npm install
+  - node ./render.js
+  - mkdir .public
+  - cp -r ./dist/* .public
+  - mv .public public
+  artifacts:
+    paths:
+    - public
+  only:
+  - master
+

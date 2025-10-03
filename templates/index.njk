@@ -1,0 +1,121 @@
+{% extends "_layout.njk" %}
+
+{% block content %}
+<section class="about-homepage">
+    <div class="about-main">
+        <img class="me_pic" src="img/selfie.jpg" alt="Selfie photo of me wearing hat and sunglasses">
+    </div>
+    <div class="about-text">
+        <h1 class="title">Andrej Meliška</h1>
+        <p>
+            <strong>Webdesigner & Web Developer</strong>
+            Hello, my name is Andrej and I am a young web
+            developer from Košice, Slovakia. I am currently
+            studying at the Czech Technical University in 
+            Prague, where I am pursuing a degree in 
+            computer science.
+        </p>
+        <a href="about.html"><span class="elipse-btn">About me</span></a>
+    </div>
+</section>
+
+<section class="hobbies-homepage">
+    <div class="homepage-section-intro">
+       <h2>Hobbies</h2>
+       <p>
+            If you're looking for someone who loves spending time doing
+            sports and outdoor activities, then you've found the right 
+            person! I'm a huge fan of sports, and I love going out and 
+            being active. I'm always up for a game of floorball, hockey,
+            or even just a running session. I also enjoy hiking, 
+            camping or anything else that gets me outside.
+        </p> 
+    </div>
+    <ul class="hobbies-list">
+        <li>
+            <span><a href="hobbies-1.html">Hiking</a></span>
+            <a href="hobbies-1.html"><img class="homepage-hobbies-image" src="img/tatras.png" alt="Me in the high tatras"></a>
+        </li>
+        <li>
+            <span><a href="hobbies-2.html">Playing floorball</a></span>
+            <a href="hobbies-2.html"><img class="homepage-hobbies-image" src="img/team.png" alt="ATU winnig against Bohemians team photo in Prague games"></a>
+        </li>
+        <li>
+            <span><a href="hobbies-3.html">Watching NHL</a></span>
+            <a href="hobbies-3.html"><img class="homepage-hobbies-image" src="img/tampa.png" alt="Me cheering Tampa Bay Lightning wearing their merch"></a>
+        </li>
+    </ul>
+    <a href="hobbies.html"><span class="button-white">Hobbies</span></a>
+</section>
+
+<section class="services-homepage">
+    <div class="homepage-section-intro">
+        <h2>Services</h2>
+            <p>Here you will find a list of services 
+                that I primarily focus on. I have been
+                 dealing with fitness training 
+                 and tutoring mathematics for about a year now
+                 and doing shisha master during summer.
+                 More information about services can be found on 
+                 a separate page. 
+            </p>
+    </div>
+    <div class="services-cards">
+        <div class="card">
+            <span class="fa fa-glass"></span>
+            <h3>Shisha Master</h3>
+            <p>
+                Are you bored or do you want to try something new?
+                You can try one of my hookah's and you will instantly love it!  
+            </p>
+            <a href="service-1.html">Read more</a>
+        </div>
+   
+        <div class="card-middle">
+            <span class="fa fa-dumbbell"></span>
+            <h3>Fitness trainer</h3>
+            <p>
+                Do you want to loose fat or gain muscle? Or do you just 
+                want to stay fit and healthy? Then you are looking at the right 
+                person.
+            </p>
+            <a href="service-2.html">Read more</a>
+        </div>
+    
+    
+        <div class="card">
+        <span class="fa fa-calculator"></span>
+            <h3>Mathematics tutor</h3>
+            <p>
+                Are you preparing for your final exams and there is something you 
+                do not understand, or do you want to be smarter than your classmates?
+                Let me help you!
+            </p>
+            <a href="service-3.html">Read more</a>
+        </div>
+    </div>
+    <a href="service.html"><span class="button-blue">Services</span></a>
+</section>
+
+<div class="d-line"></div>
+
+<section class="contact-homepage">
+    <div class="homepage-section-intro">
+        <h2>Contact me</h2>
+        <p>If you have any questions or you are interested in
+                any of my services, do not hesitate to contact me!
+                If we sit down, you will be a little closer to 
+                your goal. And if not, nothing will happen at all.
+        </p>
+    </div>
+    <div class="contact-box">
+        <form action="https://formspree.io/f/xeqnplzp" method="POST">
+            <input type="text" class="field" placeholder="Your name" required>
+            <input type="email" class="field" placeholder="Your email" required>
+            <textarea class="field area" placeholder="Message"></textarea>
+            <button type="submit" class="button-blue">Send</button>
+        </form>
+    </div>
+</section>
+
+{% endblock %} 

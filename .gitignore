@@ -1,0 +1,6 @@
+.dccache
+.DS_store
+node_modules
+dist
+.vscode/c_cpp_properties.json
+.firebase/hosting.ZGlzdA.cache

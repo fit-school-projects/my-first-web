@@ -1,0 +1,26 @@
+{% extends "_layout.njk" %}
+
+{% block content %}
+
+<section class="contact-homepage">
+    <div class="contact page">
+        <h1 class="title">Contact me</h1>
+            <p class="intro">Finally it all comes to this moment. If you are
+                somehow interested in any of my services or you
+                would like to know me a lit a bit more, do not hesitate
+                and shoot me a text or fill up the contact form below. 
+            </p>
+    </div>
+    <div class="contact-box">
+        <form action="https://formspree.io/f/xeqnplzp" method="POST">
+            <input type="text" class="field" placeholder="Your name" required>
+            <input type="email" class="field" placeholder="Your email" required>
+            <textarea class="field area" placeholder="Message"></textarea>
+            <button type="submit" class="button-blue">Send</button>
+        </form>
+    </div>
+</section>
+
+
+
+{% endblock %} 

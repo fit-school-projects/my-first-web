@@ -1,0 +1,15 @@
+<ul class="breadcrumb">
+    {% if id != 'index' %}
+    <li><a href="./">Home</a></li>
+
+    {% if id.slice(0,7) == 'service' and id.length > 7 %}
+    <li><a href="service.html">Services</a></li>
+    {% endif %}
+
+    {% if id.slice(0,7) == 'hobbies' and id.length > 7 %}
+    <li><a href="hobbies.html">Hobbies</a></li>
+    {% endif %}
+
+    <li>{{ title }}</li>
+    {% endif %}
+</ul>
